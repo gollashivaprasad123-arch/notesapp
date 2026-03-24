@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+
+    
+
+    <div class="nav-center">
+        <h1>📝 Notes Management System</h1>
+    </div>
+
+    <div class="nav-links">
+        
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/feedback">Feedback</a>
+        <a href="/logout">Logout</a>
+    </div>
+
+</div>
+
+</div>
+
+
+
+<div class="dashboard">
+
+<h2>Add Note</h2>
+
+<form action="/add_note" method="POST">
+
+<input type="text" name="title" placeholder="Title">
+<textarea name="content" placeholder="Write your note"></textarea>
+
+<button type="submit">Add Note</button>
+
+</form>
+
+<hr>
+
+<h3>Your Notes</h3>
+
+{% for note in notes %}
+
+<div class="note-card">
+
+<h4>{{note[1]}}</h4>
+<p>{{note[2]}}</p>
+
+<a class="edit-btn" href="/edit/{{note[0]}}">Edit</a>
+<a class="delete-btn" href="/delete/{{note[0]}}">Delete</a>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+<p>All Rights Reserved 2026 | Made by Shivaprasad</p>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

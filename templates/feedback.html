@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+    <h2>Notes Management System</h2>
+</div>
+
+<div class="page-container">
+    <div class="page-card">
+        <h2>Feedback</h2>
+
+        <form method="POST">
+            <textarea placeholder="Write your feedback here..." required></textarea>
+            <button type="submit">Submit Feedback</button><br><br>
+            <a href="/dashboard">Dashboard</a>
+        </form>
+    </div>
+</div>
+
+<footer>
+    All Rights Reserved 2026 | Made by Shivaprasad
+</footer>
+
+</body>
+</html>
+
