@@ -1,43 +1,35 @@
 <!DOCTYPE html>
 <html>
 <head>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 
 <body>
 
+<!-- Navbar -->
 <div class="navbar">
-
-    
-
     <div class="nav-center">
         <h1>📝 Notes Management System</h1>
     </div>
-
-    
-
 </div>
 
+<!-- Login Form -->
 <div class="form-container">
 
-<h2>Login</h2>
+    <h2>Login</h2>
 
-<form action="/login" method="POST">
+    <form action="/login" method="POST">
 
-<input type="email" name="email" placeholder="Email" required>
-<input type="password" name="password" placeholder="Password" required>
+        <input type="email" name="email" placeholder="Email" required>
 
-<button type="submit">Login</button>
+        <input type="password" name="password" placeholder="Password" required>
 
-</form>
+        <button type="submit">Login</button>
 
-</div>
+    </form>
 
-<!-- FOOTER -->
-<div class="footer">
-<p>All Rights Reserved 2026 | Made by Shivaprasad</p>
 </div>
 
 </body>
 </html>
-

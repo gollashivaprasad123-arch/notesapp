@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
-<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 
 <body>
@@ -12,13 +13,19 @@
 
 <div class="page-container">
     <div class="page-card">
+
         <h2>Feedback</h2>
 
         <form method="POST">
-            <textarea placeholder="Write your feedback here..." required></textarea>
-            <button type="submit">Submit Feedback</button><br><br>
-            <a href="/dashboard">Dashboard</a>
+
+            <textarea name="feedback" placeholder="Write your feedback here..." required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+            <a href="/dashboard" class="back-btn">Dashboard</a>
+
         </form>
+
     </div>
 </div>
 
@@ -28,4 +35,3 @@
 
 </body>
 </html>
-
